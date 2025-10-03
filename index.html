@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vijay Bhasker UI/UX Mentoring - Become a Job-Ready Designer</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <!-- Tailwind CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <!-- Animate On Scroll CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth }
+    .sticky-cta {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: linear-gradient(to right, #1e3a8a 0%, #2563eb 100%);
+      box-shadow: 0 -2px 16px rgba(37, 99, 235, 0.10);
+      display: flex; justify-content: center;
+    }
+    .sticky-cta a {
+      background: #fde68a; color: #1e3a8a;
+      font-weight:bold; font-size:1.11rem;
+      padding: 13px 39px; border-radius: 99px; margin: 13px 0;
+      box-shadow: 0 2px 15px rgba(253,230,138,.11); transition: background .18s;
+    }
+    .sticky-cta a:hover { background:#fbbf24; }
+  </style>
+</head>
+<body class="bg-white text-gray-900 font-sans antialiased">
+
+<!-- HERO Section (matches screenshot) -->
+<section class="pt-10 pb-7 px-3 lg:px-0 bg-white w-full" data-aos="fade-up">
+  <div class="max-w-5xl mx-auto flex flex-col lg:flex-row items-center gap-14">
+    <div class="flex-1">
+      <span class="text-yellow-600 font-semibold text-sm uppercase">Guaranteed Satisfaction</span>
+      <h1 class="text-4xl lg:text-5xl font-extrabold mt-3 mb-4 leading-tight">
+        Level Up Your UX Career<br>with <span class="text-blue-800">Expert Mentoring</span>
+      </h1>
+      <p class="mb-3 text-gray-700 text-lg">
+        Unlock next-gen UI/UX skills and become a job-ready designer. Personal feedback, live coaching, and real projects for portfolio impact.
+      </p>
+      <div class="flex gap-3 mb-5">
+        <a href="#enroll" class="bg-purple-600 text-white px-7 py-3 rounded-xl font-bold shadow hover:bg-purple-700 transition">Get Started</a>
+        <a href="#howitworks" class="px-7 py-3 rounded-xl font-bold border-2 border-purple-600 text-purple-600 hover:bg-purple-50 transition">See How It Works</a>
+      </div>
+      <div class="flex items-center gap-4 mt-2">
+        <div class="bg-white rounded-xl shadow px-4 py-2 flex items-center gap-2">
+          <span class="font-bold text-yellow-500 text-2xl">97%</span>
+          <span class="text-xs text-gray-700">Placement Rate</span>
+        </div>
+        <div class="bg-white rounded-xl shadow px-4 py-2 flex items-center gap-2">
+          <span class="font-bold text-purple-600 text-2xl">100+</span>
+          <span class="text-xs text-gray-700">Mentored Alumni</span>
+        </div>
+        <div class="bg-white rounded-xl shadow px-4 py-2 flex items-center gap-2">
+          <span class="font-bold text-blue-700 text-2xl">10</span>
+          <span class="text-xs text-gray-700">Years Experience</span>
+        </div>
+      </div>
+    </div>
+    <div class="flex-1 flex flex-col items-center gap-3" data-aos="fade-left">
+      <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Mentor Vijay Bhasker" class="w-44 h-44 rounded-full object-cover shadow-lg border-4 border-blue-200 mb-2">
+      <div class="mt-2 text-center text-gray-500 text-xs">Mentored by Vijay Bhasker, Sr. UX Manager</div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Bar (matches style and layout) -->
+<section class="max-w-5xl mx-auto py-7 px-4" data-aos="fade-up">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+    <div>
+      <div class="text-3xl font-extrabold text-purple-700">180+</div>
+      <div class="text-sm text-gray-800">Expert Mentoring Sessions</div>
+    </div>
+    <div>
+      <div class="text-3xl font-extrabold text-purple-700">10K+</div>
+      <div class="text-sm text-gray-800">Student Success Stories</div>
+    </div>
+    <div>
+      <div class="text-3xl font-extrabold text-purple-700">15+</div>
+      <div class="text-sm text-gray-800">Special Case Studies</div>
+    </div>
+    <div>
+      <div class="text-3xl font-extrabold text-purple-700">100K+</div>
+      <div class="text-sm text-gray-800">Learning Hours</div>
+    </div>
+  </div>
+</section>
+
+<!-- "How mentoring works" (3 cards just like screenshot) -->
+<section class="max-w-5xl mx-auto px-4 py-10" data-aos="fade-up" id="howitworks">
+  <h2 class="text-2xl font-bold mb-7">How Does Our Mentoring Work?</h2>
+  <div class="grid md:grid-cols-3 gap-7">
+    <div class="bg-white rounded-xl shadow p-6 text-center">
+      <div class="text-purple-700 text-3xl mb-2"><i class="fas fa-chalkboard-teacher"></i></div>
+      <h3 class="font-bold text-xl mb-2">1:1 Live Mentoring</h3>
+      <p class="text-gray-600 mb-3">Get actionable feedback on your designs each week—just like in a real product team.</p>
+      <a href="#enroll" class="text-purple-700 font-bold hover:underline text-sm">Learn More</a>
+    </div>
+    <div class="bg-white rounded-xl shadow p-6 text-center">
+      <div class="text-purple-700 text-3xl mb-2"><i class="fas fa-clock"></i></div>
+      <h3 class="font-bold text-xl mb-2">Flexible Scheduling</h3>
+      <p class="text-gray-600 mb-3">Choose your call slots. Learn part-time or full-time. Accountability with weekly check-ins.</p>
+      <a href="#enroll" class="text-purple-700 font-bold hover:underline text-sm">Learn More</a>
+    </div>
+    <div class="bg-white rounded-xl shadow p-6 text-center">
+      <div class="text-purple-700 text-3xl mb-2"><i class="fas fa-comments"></i></div>
+      <h3 class="font-bold text-xl mb-2">Interactive Portfolio Reviews</h3>
+      <p class="text-gray-600 mb-3">Showcase real case studies and unlock recruiter attention with live document critique.</p>
+      <a href="#enroll" class="text-purple-700 font-bold hover:underline text-sm">Learn More</a>
+    </div>
+  </div>
+</section>
+
+<!-- Big Visual + "Access to learning" block -->
+<!-- <section class="max-w-5xl mx-auto px-4 py-16" data-aos="fade-right">
+  <div class="flex flex-col md:flex-row items-center gap-9">
+    <div class="flex-1 flex flex-col items-center gap-4">
+      <img src="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=400&q=80" alt="Student learning" class="rounded-2xl shadow-lg w-44 h-44 object-cover">
+    </div>
+    <div class="flex-1">
+      <h2 class="font-bold text-xl mb-3">Access to UI/UX Learning Anytime, Anywhere</h2>
+      <p class="text-gray-600 mb-3">
+        Use latest video and interactive tools. Private Slack for Q&A, live review calls, and alumni network for career growth.
+      </p>
+      <a href="#enroll" class="bg-purple-700 text-white px-7 py-2 rounded-xl font-bold mt-2 inline-block">Start Learning</a>
+    </div>
+  </div>
+</section> -->
+
+<!-- Curriculum Details (replaces Choose the Course section) -->
+<section class="max-w-5xl mx-auto px-4 py-10" data-aos="fade-up">
+    <h2 class="text-2xl font-bold mb-8">Curriculum Overview: What You'll Master in 12 Weeks</h2>
+    <div class="grid md:grid-cols-3 gap-7">
+      <div class="bg-white shadow rounded-xl p-5 text-center">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" class="rounded-lg w-full h-28 object-cover mb-3" alt="Module 1">
+        <h4 class="font-bold text-lg mb-1">Module 1: UX & Design Foundations</h4>
+        <ul class="list-disc text-left text-gray-700 text-sm ml-4 mb-2">
+          <li>UX principles & psychology</li>
+          <li>Design process fundamentals</li>
+          <li>Understanding real users</li>
+        </ul>
+        <div class="text-purple-700 font-bold text-sm">Live Critiques • 1:1 Mentor Feedback</div>
+      </div>
+      <div class="bg-white shadow rounded-xl p-5 text-center">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=400&q=80" class="rounded-lg w-full h-28 object-cover mb-3" alt="Module 2">
+        <h4 class="font-bold text-lg mb-1">Module 2: Tools & Wireframes</h4>
+        <ul class="list-disc text-left text-gray-700 text-sm ml-4 mb-2">
+          <li>Figma & prototyping</li>
+          <li>Wireframes & user flows</li>
+          <li>Design systems in practice</li>
+        </ul>
+        <div class="text-purple-700 font-bold text-sm">Hands-on Projects • Resource Kits</div>
+      </div>
+      <div class="bg-white shadow rounded-xl p-5 text-center">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=400&q=80" class="rounded-lg w-full h-28 object-cover mb-3" alt="Module 3">
+        <h4 class="font-bold text-lg mb-1">Module 3: UI, Testing & Portfolio</h4>
+        <ul class="list-disc text-left text-gray-700 text-sm ml-4 mb-2">
+          <li>Pixel-perfect UIs & accessibility</li>
+          <li>Usability testing & analytics</li>
+          <li>Portfolio reviews & interview prep</li>
+        </ul>
+        <div class="text-purple-700 font-bold text-sm">Portfolio Finalization • Career Workshops</div>
+      </div>
+    </div>
+  </section>
+  
+
+<!-- Schedule Section -->
+<section class="max-w-5xl mx-auto px-4 py-10" data-aos="fade-left">
+  <div class="flex flex-col md:flex-row items-center gap-7">
+    <div class="flex-1 flex flex-col items-center gap-2">
+      <img src="https://randomuser.me/api/portraits/women/50.jpg" class="rounded-full w-32 h-32 object-cover mb-2">
+      <h4 class="font-bold text-lg mb-2">Book Your Mentor Session</h4>
+      <a href="#enroll" class="bg-purple-700 text-white px-7 py-2 rounded-xl font-bold">Schedule Now</a>
+    </div>
+    <div class="flex-1">
+      <p class="text-lg font-bold mb-2">You pick your timing, we make it fit your pace. Mentoring for all levels, personalized to your career ambition.</p>
+      <p class="text-gray-600">Flexible slots, lifetime alumni support, and portfolio refresh included after course completion.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section (carousel style for scroll) -->
+<section class="max-w-5xl mx-auto px-4 py-12" data-aos="fade-up">
+  <h2 class="text-2xl font-bold mb-8">What Our Students Say?</h2>
+  <div class="flex overflow-x-auto gap-7 pb-2 pt-1">
+    <div class="min-w-[290px] bg-white rounded-xl shadow-lg p-5 flex-shrink-0">
+      <div class="flex gap-4 items-center mb-3">
+        <img src="https://randomuser.me/api/portraits/men/44.jpg" class="w-10 h-10 rounded-full object-cover border-2 border-purple-300">
+        <div>
+          <div class="font-bold">Aditya Kumar</div>
+          <div class="text-yellow-500 text-xs">★★★★★</div>
+        </div>
+      </div>
+      <div class="text-gray-700 text-[15px] mb-2 font-medium">“Portfolio and mentor feedback gave me instant confidence—hired in 2 months!”</div>
+      <div class="text-xs text-gray-400">Now @ SaaS Startup</div>
+    </div>
+    <div class="min-w-[290px] bg-white rounded-xl shadow-lg p-5 flex-shrink-0">
+      <div class="flex gap-4 items-center mb-3">
+        <img src="https://randomuser.me/api/portraits/women/65.jpg" class="w-10 h-10 rounded-full object-cover border-2 border-purple-300">
+        <div>
+          <div class="font-bold">Neha Sharma</div>
+          <div class="text-yellow-500 text-xs">★★★★★</div>
+        </div>
+      </div>
+      <div class="text-gray-700 text-[15px] mb-2 font-medium">“Real case studies and 1:1 calls helped me get multiple offers!”</div>
+      <div class="text-xs text-gray-400">Now @ FinTech Agency</div>
+    </div>
+    <div class="min-w-[290px] bg-white rounded-xl shadow-lg p-5 flex-shrink-0">
+      <div class="flex gap-4 items-center mb-3">
+        <img src="https://randomuser.me/api/portraits/men/23.jpg" class="w-10 h-10 rounded-full object-cover border-2 border-purple-300">
+        <div>
+          <div class="font-bold">Rahul Das</div>
+          <div class="text-yellow-500 text-xs">★★★★★</div>
+        </div>
+      </div>
+      <div class="text-gray-700 text-[15px] mb-2 font-medium">“Mentor review calls & alumni group boosted my confidence for interviews.”</div>
+      <div class="text-xs text-gray-400">Now @ Tech Agency</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="max-w-4xl mx-auto px-4 py-16 bg-gray-50" data-aos="fade-up" id="faq">
+    <h2 class="text-3xl font-bold text-center mb-10">Frequently Asked Questions</h2>
+    <div class="space-y-4">
+      
+      <!-- FAQ Item 1 -->
+      <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+        <button class="faq-toggle w-full text-left p-6 flex justify-between items-center hover:bg-gray-50 transition-colors" onclick="toggleFAQ(this)">
+          <span class="font-semibold text-lg">Do I need prior design experience to join?</span>
+          <svg class="faq-icon w-6 h-6 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="faq-content px-6 pb-6 hidden">
+          <p class="text-gray-600">No prior experience needed! Our mentoring starts from fundamentals and builds up systematically. Whether you're transitioning careers or starting fresh, we'll guide you step-by-step.</p>
+        </div>
+      </div>
+  
+      <!-- FAQ Item 2 -->
+      <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+        <button class="faq-toggle w-full text-left p-6 flex justify-between items-center hover:bg-gray-50 transition-colors" onclick="toggleFAQ(this)">
+          <span class="font-semibold text-lg">How does 1:1 mentoring work?</span>
+          <svg class="faq-icon w-6 h-6 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="faq-content px-6 pb-6 hidden">
+          <p class="text-gray-600">You'll have weekly 60-minute video calls with Vijay Bhasker. Review your work, get feedback, discuss career goals, and receive personalized guidance on your portfolio projects. Plus 24/7 Slack support for quick questions.</p>
+        </div>
+      </div>
+  
+      <!-- FAQ Item 3 -->
+      <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+        <button class="faq-toggle w-full text-left p-6 flex justify-between items-center hover:bg-gray-50 transition-colors" onclick="toggleFAQ(this)">
+          <span class="font-semibold text-lg">What if I can't commit to full-time learning?</span>
+          <svg class="faq-icon w-6 h-6 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="faq-content px-6 pb-6 hidden">
+          <p class="text-gray-600">Perfect for part-time learners! Our flexible schedule adapts to your availability. Most students dedicate 8-12 hours per week and complete successfully while working full-time jobs.</p>
+        </div>
+      </div>
+  
+      <!-- FAQ Item 4 -->
+      <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+        <button class="faq-toggle w-full text-left p-6 flex justify-between items-center hover:bg-gray-50 transition-colors" onclick="toggleFAQ(this)">
+          <span class="font-semibold text-lg">What tools/software do I need?</span>
+          <svg class="faq-icon w-6 h-6 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="faq-content px-6 pb-6 hidden">
+          <p class="text-gray-600">You'll primarily use Figma (free version works fine), plus some basic tools for research and presentation. We provide all templates, resources, and guide you through tool setup in week 1.</p>
+        </div>
+      </div>
+  
+      <!-- FAQ Item 5 -->
+      <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+        <button class="faq-toggle w-full text-left p-6 flex justify-between items-center hover:bg-gray-50 transition-colors" onclick="toggleFAQ(this)">
+          <span class="font-semibold text-lg">Is job placement guaranteed?</span>
+          <svg class="faq-icon w-6 h-6 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="faq-content px-6 pb-6 hidden">
+          <p class="text-gray-600">While we can't guarantee placement (depends on market conditions and individual effort), 97% of our graduates who complete the program and apply our guidance get hired within 6 months. We provide interview prep, referrals, and ongoing career support.</p>
+        </div>
+      </div>
+  
+      <!-- FAQ Item 6 -->
+      <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+        <button class="faq-toggle w-full text-left p-6 flex justify-between items-center hover:bg-gray-50 transition-colors" onclick="toggleFAQ(this)">
+          <span class="font-semibold text-lg">What's your refund policy?</span>
+          <svg class="faq-icon w-6 h-6 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="faq-content px-6 pb-6 hidden">
+          <p class="text-gray-600">Full refund within the first 7 days, no questions asked. After that, we're confident you'll see the value, but we're always open to discussing individual situations if you're not satisfied.</p>
+        </div>
+      </div>
+  
+      <!-- FAQ Item 7 -->
+      <div class="bg-white rounded-xl shadow-sm overflow-hidden" id="faq">
+        <button class="faq-toggle w-full text-left p-6 flex justify-between items-center hover:bg-gray-50 transition-colors" onclick="toggleFAQ(this)">
+          <span class="font-semibold text-lg">How is this different from online courses?</span>
+          <svg class="faq-icon w-6 h-6 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="faq-content px-6 pb-6 hidden">
+          <p class="text-gray-600">Personal mentorship makes all the difference. Instead of watching videos alone, you get direct feedback on YOUR work, personalized career advice, portfolio reviews, and real industry connections. It's like having a senior designer as your personal coach.</p>
+        </div>
+      </div>
+  
+    </div>
+    
+    <!-- CTA at bottom of FAQ -->
+    <div class="text-center mt-10">
+      <p class="text-gray-600 mb-4">Still have questions?</p>
+      <a href="#enroll" class="bg-purple-600 text-white px-8 py-3 rounded-xl font-bold hover:bg-purple-700 transition">Book a Free Consultation</a>
+    </div>
+  </section>
+  
+  <!-- JavaScript for FAQ functionality -->
+  <script>
+  function toggleFAQ(button) {
+    const content = button.nextElementSibling;
+    const icon = button.querySelector('.faq-icon');
+    
+    // Close all other FAQ items
+    document.querySelectorAll('.faq-content').forEach(item => {
+      if (item !== content) {
+        item.classList.add('hidden');
+        item.previousElementSibling.querySelector('.faq-icon').classList.remove('rotate-180');
+      }
+    });
+    
+    // Toggle current item
+    content.classList.toggle('hidden');
+    icon.classList.toggle('rotate-180');
+  }
+  </script>
+  
+
+<!-- Newsletter / Final CTA (matches screenshot, but landed text for mentoring) -->
+<section class="w-full py-24 bg-gray-900" id="enroll" data-aos="fade-up">
+  <div class="max-w-3xl mx-auto text-center">
+    <h2 class="text-4xl font-bold text-white mb-2">Subscribe for Mentoring Updates</h2>
+    <p class="text-blue-200 mb-6">Get latest batch info, career advice, and mentoring discounts. Free trial for October enrollees!</p>
+    <form class="flex flex-col md:flex-row gap-5 items-center justify-center mb-4">
+      <input type="email" placeholder="Your email address" class="rounded-full px-6 py-3 text-gray-900 text-base max-w-sm w-full" required>
+      <button class="bg-yellow-400 text-blue-900 font-bold px-8 py-3 rounded-full hover:bg-yellow-300 transition">Get Started</button>
+    </form>
+    <div class="text-yellow-300 font-bold">⚡ October batch almost full!</div>
+  </div>
+</section>
+
+<footer class="w-full bg-gray-100 py-10" id="contact">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8 items-start">
+      <!-- Brand -->
+      <div class="sm:col-span-2 md:col-span-1 flex items-center">
+        <span class="font-bold text-xl text-purple-600">DEZINERDOT</span>
+      </div>
+      <!-- Course -->
+      <div>
+        <div class="font-semibold mb-1 text-lg">Course</div>
+        <div class="text-sm text-gray-600">Roadmap</div>
+      </div>
+      <!-- Resources -->
+      <div>
+        <div class="font-semibold mb-1 text-lg">Resources</div>
+        <div class="text-sm text-gray-600"><a href="#faq">FAQ</a></div>
+      </div>
+      <!-- Support -->
+      <div>
+        <div class="font-semibold mb-1 text-lg">Support</div>
+        <div class="text-sm text-gray-600">Deziner.</div>
+      </div>
+      <!-- Follow -->
+      <div>
+        <div class="font-semibold mb-1 text-lg">Follow</div>
+        <div class="flex gap-4 mt-1">
+          <a href="#" class="text-gray-600 hover:text-purple-700 text-sm">LinkedIn</a>
+          <a href="#" class="text-gray-600 hover:text-purple-700 text-sm">Instagram</a>
+          <a href="#" class="text-gray-600 hover:text-purple-700 text-sm">Twitter</a>
+        </div>
+      </div>
+    </div>
+    <!-- Legals/Note -->
+    <div class="max-w-6xl mx-auto px-6 pt-7">
+      <div class="text-xs text-center text-gray-400 pt-2 border-t border-gray-200 mt-2">
+        &copy; 2025 Vijay Bhasker Mentoring. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+  
+
+<!-- Sticky CTA -->
+<div class="sticky-cta">
+  <a href="#enroll">🚀 Reserve My Mentor Seat Now</a>
+</div>
+
+<!-- Animate On Scroll JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({ once:true, duration:1000, offset:80 });</script>
+</body>
+</html>
